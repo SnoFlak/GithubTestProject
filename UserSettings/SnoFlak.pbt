@@ -6,3 +6,4 @@ ObjectSettings {
     }
   }
 }
+LastSavedScene: "Main"
